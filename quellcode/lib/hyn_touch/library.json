@@ -1,0 +1,2 @@
+{ "name": "hyn_touch", "version": "2.10.0", "frameworks": "arduino", "platforms": "espressif32",
+  "build": { "srcFilter": ["+<*.c>", "+<hyn_chips/*.c>"], "includeDir": ".", "libArchive": false } }

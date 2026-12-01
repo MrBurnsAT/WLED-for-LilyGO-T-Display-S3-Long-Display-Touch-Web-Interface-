@@ -1,0 +1,4 @@
+{
+  "name": "tdisplay_s3_long",
+  "build": { "libArchive": false }
+}

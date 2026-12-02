@@ -6,7 +6,7 @@ Basis: WLED `main` (Build 2607201), ESP32-S3, 16 MB Flash, 8 MB PSRAM.
 
 1. Board per USB-C anschließen. Falls kein Port erscheint: **BOOT** gedrückt halten, kurz **RST** drücken, BOOT loslassen.
 2. Auf https://esptool.spacehuhn.com/ **Connect** klicken und den Port wählen.
-3. Datei `WLED_T-Display-S3-Long_merged_v4.bin` bei **Offset `0x0`** hinzufügen.
+3. Datei `WLED_T-Display-S3-Long_merged_v5.bin` bei **Offset `0x0`** hinzufügen.
 4. Optional zuerst **Erase** (empfohlen bei Erstinstallation, löscht alte Einstellungen).
 5. **Program** klicken. Danach **RST** drücken.
 
@@ -48,6 +48,7 @@ Links sechs große Tasten (Licht, Effekte, Paletten, Farbe, Presets, Info), rech
 - Serial-Log: USB-Anschluss des Boards, 115200 Baud (z. B. Console-Tab auf esptool.spacehuhn.com oder ein Serial-Monitor). Beim Start kurz RST drücken und das Log kopieren.
 - `ets_loader.c 78` mit `TG0WDT_SYS_RST`: Flash-Header falsch (QIO statt DIO) – ab `_v2` behoben.
 - Verschmiertes Bild, Streifen, Geisterbilder: Das Panel braucht komplette Bilder statt Teilbereiche – ab `_v3` behoben (Frame-Buffer im PSRAM, ganzes Bild pro Aktualisierung).
+- Regler springen auf 0 / Listen springen nach oben / nichts lässt sich auswählen: fehlerhafte Touch-Koordinaten bei fehlenden Messwerten – ab `_v5` behoben.
 - Bei jedem Problem: vor dem Neu-Flashen einmal **Erase** ausführen.
 
 ## Wichtig / Einschränkungen
